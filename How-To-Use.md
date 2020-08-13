@@ -19,5 +19,4 @@
         1.Right Click in the folder
         2.Select "Open Terminal in this folder"
         3.run "bash linux_install.sh"
-        4.Setup finished
-        5.run "python
+        4.run "python3 bot.py"
