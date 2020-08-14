@@ -8,11 +8,13 @@
 ### The bot will delete messages.
 ## `<prefix>help`
 ### The bot will send the link of this page.
-## `<prefix>status`
-### The bot will send you the status of the bot server including usage of CPU, CPU temperature, etc.
+## `<prefix>kick <tag user> <reason(can be empty)>
+### The bot will kick the people you tag.
 ## `<prefix>ping`
 ### The bot will send the latency between the bot and Discord server.
 ## `<prefix>qr <website>`
 ### The bot will generate a QR Code and sent it to you.
 ## `<prefix>say <message>`
 ### The bot will delete your command and repeat the message
+## `<prefix>status`
+### The bot will send you the status of the bot server including usage of CPU, CPU temperature, etc.
