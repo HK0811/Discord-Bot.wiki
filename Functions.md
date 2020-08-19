@@ -8,8 +8,6 @@ The bot will choose one selection randomly
 The bot will delete messages.
 ### `<prefix>help`
 The bot will send the link of this page.
-### `<prefix>kick <tag user> <reason(can be empty)>`
-The bot will kick the people you tag.
 ### `<prefix>ping`
 The bot will send the latency between the bot and Discord server.
 ### `<prefix>qr <website>`
